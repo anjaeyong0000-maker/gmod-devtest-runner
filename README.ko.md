@@ -193,7 +193,8 @@ pwsh tests/tools_test.ps1        # tools/Invoke-Devtest.ps1 (검사 10개, Windo
 
 ## 검증한 범위
 
-2026-12-07, Windows 10, LuaJIT 2.1(git bash, PowerShell 7, Windows PowerShell 5.1)에서 확인했습니다.
+2026-12-07, Windows 10, LuaJIT 2.1(git bash, PowerShell 7, Windows PowerShell 5.1)에서 확인했습니다. 같은 시험 세 묶음이 GitHub Actions(Ubuntu,
+apt로 설치한 LuaJIT, bash, PowerShell 7)에서도 통과합니다.
 
 - 가짜 API 위에서 실행기 동작 67개: 시험·실행 순서, 실행 중에 들어온 요청, 시간 초과, 이름으로
   멈추기, Lua 오류, 틀린 검사, 건너뛰기, 없는 이름, 와일드카드, 중복, 한 번에 시험 2000개, 깨진 시험
@@ -207,7 +208,6 @@ pwsh tests/tools_test.ps1        # tools/Invoke-Devtest.ps1 (검사 10개, Windo
 - **실제 Garry's Mod 서버에서 돌려 보기.** 가짜 API는 진짜와 다를 수 있습니다. 예를 들어 여러
   애드온에 걸친 `lua/` 파일을 `file.Find`가 어떻게 보여 주는지, 봇이 어떻게 움직이는지.
 - 리눅스 서버, macOS에서의 `tools/devtest.sh`.
-- `.github/workflows/test.yml`의 GitHub Actions(아직 한 번도 돌지 않았습니다).
 
 ## 어떻게 만들었나
 

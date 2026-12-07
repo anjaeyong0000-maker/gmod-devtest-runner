@@ -199,7 +199,8 @@ result produced by the real runner (`tests/make_result.lua`).
 ## What has been verified
 
 Verified on 2026-12-07 on Windows 10 with LuaJIT 2.1 (git bash, PowerShell 7 and Windows
-PowerShell 5.1):
+PowerShell 5.1). The same three test suites also pass in GitHub Actions (Ubuntu, LuaJIT from
+apt, bash, PowerShell 7):
 
 - Runner logic against the fake API, 67 checks: order of tests and runs, requests that
   arrive during a run, timeouts, abort by name, Lua errors, failed checks, skips, unknown
@@ -215,7 +216,6 @@ Not verified yet:
 - **A run on a real Garry's Mod server.** The fake API may differ from the real one, for
   example in how `file.Find` lists `lua/` files across addons, or how bots behave.
 - Linux servers, and `tools/devtest.sh` on macOS.
-- The GitHub Actions workflow in `.github/workflows/test.yml` (it has not run yet).
 
 ## How this was made
 
