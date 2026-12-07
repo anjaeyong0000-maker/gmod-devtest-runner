@@ -220,10 +220,12 @@ Not verified yet:
 ## How this was made
 
 This runner comes from the in-game test runner of a private Garry's Mod gamemode project.
-In that project the code was written with AI coding assistants. The author decided what
-the runner had to do (for example: never run two tests at once, cut off tests that hang,
-track the bots each test creates, and only record side effects instead of undoing them)
-and ran it against the project's own tests on a development server.
+In that project the author decided what to build, the code was written with AI coding
+assistants, and each game system got automatic tests run through this runner on a
+development server. The author ran the server, checked the results and recorded them.
+The design details of the runner (one test at a time, cutting off tests that hang,
+tracking bots, recording side effects instead of undoing them) came out of that work
+with the assistants.
 
 This public version was rewritten and generalized by Claude (Anthropic's AI model, in
 Claude Code) at the author's request: the gamemode-specific parts were removed, and the
