@@ -1,0 +1,20 @@
+name: test
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install LuaJIT
+        run: sudo apt-get update && sudo apt-get install -y luajit
+      - name: Runner tests (fake GMod API)
+        run: luajit tests/runner_test.lua
+      - name: Bash helper tests
+        run: bash tests/tools_test.sh
+      - name: PowerShell helper tests
+        shell: pwsh
+        run: ./tests/tools_test.ps1

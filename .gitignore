@@ -1,0 +1,12 @@
+# Editor and OS files
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+.DS_Store
+
+# Never commit server data, logs or secrets
+*.log
+*.db
+.env
+data/
